@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="GymHall - Your Premium Fitness Destination. Transform your body, transform your life.">
+    <title>GymHall - Premium Fitness & Gym Services</title>
+
+    <link rel="shortcut icon" href="logo.jpg" type="image/x-icon">
+    
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZmCUL5aI4y7tL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script src="https://kit.fontawesome.com/b036dbaf8d.js" crossorigin="anonymous"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-dumbbell"></i>
+                    <span>GymHall</span>
+                </div>
+                
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link" data-link="home">Home</a></li>
+                    <li><a href="#services" class="nav-link" data-link="services">Services</a></li>
+                    <li><a href="#pricing" class="nav-link" data-link="pricing">Pricing</a></li>
+                    <li><a href="#testimonials" class="nav-link" data-link="testimonials">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link cta-link" data-link="contact">Join Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Body, Transform Your Life</h1>
+            <p class="hero-subtitle">Experience premium fitness with state-of-the-art equipment and expert trainers</p>
+            <button class="btn btn-primary" id="heroBtn">Start Your Journey</button>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive fitness solutions tailored to your needs</p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Strength Training</h3>
+                    <p>Build muscle and increase your strength with our certified trainers using modern equipment</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart-pulse"></i>
+                    </div>
+                    <h3>Cardio & Endurance</h3>
+                    <p>Improve your cardiovascular health with our state-of-the-art cardio equipment</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Yoga & Flexibility</h3>
+                    <p>Enhance flexibility and mental wellness through guided yoga and stretching classes</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-person-hiking"></i>
+                    </div>
+                    <h3>Personal Training</h3>
+                    <p>One-on-one training sessions with certified fitness professionals for personalized results</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Nutrition Coaching</h3>
+                    <p>Customized meal plans and nutrition guidance from our expert dietitians</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Group Classes</h3>
+                    <p>Dynamic group fitness classes including spinning, HIIT, Zumba, and more</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Membership Plans</h2>
+            <p class="section-subtitle">Choose the plan that works best for you</p>
+
+            <div class="pricing-grid">
+                <div class="pricing-card" data-plan="basic">
+                    <h3>Basic</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">29</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Gym Access 5 days/week</li>
+                        <li><i class="fas fa-check"></i> Equipment Use</li>
+                        <li><i class="fas fa-check"></i> Member Community Access</li>
+                        <li><i class="fas fa-times"></i> Personal Trainer</li>
+                        <li><i class="fas fa-times"></i> Classes Included</li>
+                    </ul>
+                    <button class="btn btn-outline" data-action="select-plan">Choose Plan</button>
+                </div>
+
+                <div class="pricing-card featured" data-plan="premium">
+                    <div class="badge">Popular</div>
+                    <h3>Premium</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">59</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Unlimited Gym Access</li>
+                        <li><i class="fas fa-check"></i> All Equipment</li>
+                        <li><i class="fas fa-check"></i> Unlimited Classes</li>
+                        <li><i class="fas fa-check"></i> 2 Personal Training Sessions</li>
+                        <li><i class="fas fa-check"></i> Nutrition Guidance</li>
+                    </ul>
+                    <button class="btn btn-primary" data-action="select-plan">Choose Plan</button>
+                </div>
+
+                <div class="pricing-card" data-plan="elite">
+                    <h3>Elite</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">99</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Unlimited Everything</li>
+                        <li><i class="fas fa-check"></i> Private Locker</li>
+                        <li><i class="fas fa-check"></i> 4 Personal Training Sessions</li>
+                        <li><i class="fas fa-check"></i> Private Nutrition Plan</li>
+                        <li><i class="fas fa-check"></i> VIP Amenities</li>
+                    </ul>
+                    <button class="btn btn-outline" data-action="select-plan">Choose Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Success Stories</h2>
+            <p class="section-subtitle">Hear from our amazing members</p>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"GymHall changed my life! The trainers are knowledgeable, supportive, and the facilities are amazing. I've achieved results I never thought possible!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JD</div>
+                        <div class="author-info">
+                            <p class="author-name">John Davis</p>
+                            <p class="author-title">Member since 2022</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The best gym I've ever been to. Great community, clean facilities, and the group classes keep me motivated every single day!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div class="author-info">
+                            <p class="author-name">Sarah Miller</p>
+                            <p class="author-title">Premium Member</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Fantastic equipment, professional staff, and a welcoming atmosphere. The personal trainers really know what they're doing!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MC</div>
+                        <div class="author-info">
+                            <p class="author-name">Mike Chen</p>
+                            <p class="author-title">Elite Member</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/Signup Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Start Your Fitness Journey Today</h2>
+            <p class="section-subtitle">Join thousands of happy members at GymHall</p>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Why Choose GymHall?</h3>
+                    <ul class="info-list">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Modern Equipment</h4>
+                                <p>State-of-the-art fitness equipment updated regularly</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Expert Trainers</h4>
+                                <p>Certified professionals ready to guide your journey</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Community Support</h4>
+                                <p>Supportive member community to keep you motivated</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Flexible Plans</h4>
+                                <p>Membership plans that fit your budget and lifestyle</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="fullName" placeholder="Full Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email Address" required>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Phone Number" required>
+                        </div>
+
+                        <div class="form-group">
+                            <select id="plan" required>
+                                <option value="">Select Membership Plan</option>
+                                <option value="basic">Basic - $29/month</option>
+                                <option value="premium">Premium - $59/month</option>
+                                <option value="elite">Elite - $99/month</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="updates" checked>
+                            <label for="updates">Yes, send me exclusive offers and fitness tips!</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Get Started Now</button>
+                        <p class="form-notice">We respect your privacy. Your information is safe with us.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>GymHall</h4>
+                    <p>Your ultimate destination for fitness and wellness. Transform your life today.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Street, Gym City, GC 12345</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@GymHall.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 6AM-10PM, Sat-Sun: 7AM-8PM</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get fitness tips and exclusive offers</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" id="newsletterEmail">
+                        <button type="button" id="newsletterBtn"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 GymHall. All rights reserved. | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms-conditions.html">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
